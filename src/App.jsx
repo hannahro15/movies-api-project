@@ -1,5 +1,5 @@
 import './App.css'
-import { useState, useEffect } from 'react'
+import { useState } from 'react'
 import SearchBar from './components/MovieSearch'
 import MovieCard from './components/MovieCard'
 
@@ -16,7 +16,7 @@ function App() {
       const result = await response.json();
       setMovies(result.Search || []);
     } catch (error) {
-      console.error("Error fetching movies");
+      console.error("Error fetching movies", error);
       setMovies([]);
     }
   }
