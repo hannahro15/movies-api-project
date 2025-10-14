@@ -16,7 +16,7 @@ function SearchBar({ onSearch }) {
                 onChange={(e) => setSearch(e.target.value)}
                 placeholder="Search for a movie..."
             />
-            <button onClick={handleSearch}>Search</button>
+            <button onClick={handleSearch} className="ms-2">Search</button>
         </div>
     )
 }
